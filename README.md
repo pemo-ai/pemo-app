@@ -1,39 +1,38 @@
 # Pemo
 
-**Pemo** 是一款面向文档与知识工作的桌面应用：在本地集中管理资料与笔记，统一阅读多种格式，并可用 AI、插件与批量能力完成翻译、转写与整理。
+**Pemo** is a desktop application designed for document and knowledge work: centrally manage materials and notes locally, read multiple formats in a unified interface, and utilize AI, plugins, and batch capabilities for translation, transcription, and organization.
 
 ---
 
-## 资料与阅读
+## Documents & Reading
 
-- **资料库**：在首页浏览与管理文件，用收藏夹、文件夹归类内容。
-- **订阅**：支持 RSS，便于跟踪资讯与学术预印本等更新源。
-- **阅读器**：在同一套界面中打开 **PDF、EPUB、Word（`.docx`）、Markdown**、保存的网页链接，以及 **音视频** 等媒体，减少在不同软件间来回切换。
+- **Library**: Browse and manage files on the home screen, organize content using favorites and folders.
+- **Subscriptions**: Supports RSS for tracking updates from news sources, academic preprints, and more.
+- **Reader**: Open **PDF, EPUB, Word (`.docx`), Markdown**, saved web links, as well as **audio and video** files within a single interface, reducing the need to switch between different applications.
 
-## 笔记与写作
+## Notes & Writing
 
-- **笔记**：提供富文本与 Markdown 等编辑方式，与资料库联动，方便边读边记、统一归档。
+- **Notes**: Offers rich text and Markdown editing modes, integrated with the library for seamless reading and note-taking, and unified archiving.
 
-## AI 与智能助手
+## AI & Smart Assistant
 
-- **对话**：独立 AI 对话页，支持多轮交流与流式输出。
-- **Agent**：在会话中调用工具完成任务，关键操作前可确认权限，过程可跟随进度阅读。
-- **Skills（技能）**：按需启用或配置技能包；支持应用内置、自建以及与 **Codex** 等来源对接的技能。
-- **知识检索**：对本地文档与网页等内容建立索引并检索，辅助问答、摘要与资料整理。
+- **Chat**: Dedicated AI conversation page supporting multi-turn interactions and streaming output.
+- **Agent**: Invoke tools within a session to complete tasks; permissions can be confirmed before critical actions, with progress traceable during execution.
+- **Skills**: Enable or configure skill packs as needed; supports built-in, self-created, and skills integrated from sources like **Codex**.
+- **Knowledge Retrieval**: Builds and searches indexes over local documents and web pages to assist with Q&A, summarization, and document organization.
 
-## 翻译与效率
+## Translation & Productivity
 
-- **翻译**：面向文档与片段的翻译能力，并配有独立的翻译相关功能入口。
-- **批量任务**：通过任务队列批量处理文档或媒体类重复工作，减少手工逐步操作。
+- **Translation**: Translation capabilities for documents and text snippets, with a dedicated entry for translation-related functions.
+- **Batch Tasks**: Process repetitive document or media tasks via a task queue to reduce manual step-by-step operations.
 
-## 语音与媒体
+## Voice & Media
 
-- **语音合成（TTS）**：将文字朗读或导出为语音；可与插件提供的语音能力配合使用。
-- **插件扩展**：按需接入语音识别、更多 TTS 引擎、在线媒体获取等能力。
-- **本地媒体**：在可用环境下支持转码、媒体信息查看等，便于管理音视频资料。
+- **Text-to-Speech (TTS)**: Read text aloud or export as speech; can work in conjunction with voice capabilities provided by plugins.
+- **Plugins**: On-demand integration of speech recognition, additional TTS engines, online media retrieval, and other capabilities.
+- **Local Media**: Supports transcoding, media info viewing, etc., in available environments for easy management of audio and video materials.
 
-## 使用体验
+## User Experience
 
-- **自动更新**：新版本可用时检查并升级客户端。
-- **深度链接**：通过系统链接从外部打开应用并定位到对应内容。
-- **界面语言**：支持多语言界面，按使用习惯切换。
+- **Deep Links**: Open the application from external sources and navigate to specific content via system links.
+- **UI Language**: Supports multiple interface languages, switchable according to user preferences.
